@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noun Generator — Privacy Policy</title>
+  <meta name="description" content="Privacy policy of the Noun Generator app for Android and iOS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F5F3EE; --card: #FFFFFF; --ink: #1D1C1A; --muted: #7C786F;
+      --hairline: #E6E2D9; --accent: #C4603E;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #131312; --card: #1C1C1A; --ink: #EDEAE3; --muted: #9A968E; --hairline: #2A2A27; --accent: #E38C6D; }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 400 17px/1.65 Manrope, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+    .logo {
+      width: 52px; height: 52px; border-radius: 14px; background: #1D1C1A; color: #F5F3EE;
+      display: grid; place-items: center; font: 500 30px/1 Lora, Georgia, serif; flex: none;
+      border: 1px solid var(--hairline);
+    }
+    .logo span { color: #C4603E; }
+    h1 {
+      font: 500 clamp(26px, 6vw, 40px)/1.15 Lora, Georgia, serif; margin: 0; letter-spacing: -0.5px;
+      min-width: 0; overflow-wrap: break-word; hyphens: auto;
+    }
+    h2 { font: 500 23px/1.3 Lora, Georgia, serif; margin: 36px 0 8px; }
+    p, li { margin: 0 0 12px; }
+    ul { padding-left: 22px; margin: 0 0 12px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .meta { color: var(--muted); font-size: 15px; margin: 4px 0 28px; }
+    .summary {
+      background: var(--card); border: 1px solid var(--hairline); border-radius: 20px;
+      padding: 20px 24px; margin: 0 0 8px;
+    }
+    .summary ul { margin: 0; }
+    .summary li { margin-bottom: 6px; }
+    .switch { display: flex; gap: 6px; margin: 0 0 28px; }
+    .switch button {
+      font: 600 14px Manrope, system-ui, sans-serif; color: var(--ink); background: transparent;
+      border: 1px solid var(--hairline); border-radius: 12px; padding: 7px 14px; cursor: pointer;
+    }
+    .switch button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+    code { font-size: 15px; background: var(--card); border: 1px solid var(--hairline); border-radius: 6px; padding: 1px 6px; overflow-wrap: anywhere; }
+    footer { color: var(--muted); font-size: 14px; margin-top: 48px; border-top: 1px solid var(--hairline); padding-top: 16px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo" aria-hidden="true">N<span>.</span></div>
+    <h1 id="title">Privacy Policy</h1>
+  </header>
+
+  <div class="switch" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="ru" aria-pressed="false">Русский</button>
+  </div>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <article lang="en" data-lang="en">
+    <p class="meta">Noun Generator (<code>com.yktkononov.generatorofnoun</code>) · Effective date: November 28, 2026</p>
+
+    <div class="summary">
+      <ul>
+        <li>No account or sign-up.</li>
+        <li>No advertising, analytics or tracking.</li>
+        <li>The developer does not collect, store or sell any personal data.</li>
+        <li>Your favorites and settings stay on your device.</li>
+      </ul>
+    </div>
+
+    <h2>Who we are</h2>
+    <p>Noun Generator is an app for Android and iOS that shows random nouns together with their translations and descriptions. It is developed by an independent developer (“we”). You can contact us at <a href="mailto:yktdeveloper@gmail.com">yktdeveloper@gmail.com</a>.</p>
+
+    <h2>Data stored on your device</h2>
+    <p>To work, the app keeps the following information only in its local storage on your device:</p>
+    <ul>
+      <li>the words you add to favorites;</li>
+      <li>your settings: word language, app language and theme;</li>
+      <li>the last generated word;</li>
+      <li>an updated copy of the word lists, downloaded from Wikidata.</li>
+    </ul>
+    <p>This data is never sent to us. It is deleted when you clear the app data or uninstall the app. If system backup is enabled on your device (for example, Android backup to your Google account), the operating system may include this data in your device backup; that backup is managed by your device and your account provider, not by us.</p>
+
+    <h2>Internet services used by the app</h2>
+    <p>Generating words works offline. To show descriptions, images and translations, and to refresh the word lists, the app connects directly to the following third-party services:</p>
+    <ul>
+      <li><strong>Wikidata and Wikipedia</strong> (Wikimedia Foundation) — <code>wikidata.org</code>, <code>wikipedia.org</code>, <code>wikimedia.org</code>. The app requests the word you are viewing, its meanings and the related article.</li>
+      <li><strong>MyMemory</strong> (Translated) — <code>api.mymemory.translated.net</code>. Used only when there is no article in the app language: the word or the text of the description is sent to be machine-translated.</li>
+    </ul>
+    <p>As with any internet request, these services receive technical information such as your IP address and the app’s user agent (<code>NounGeneratorApp/4.0</code>). The app does not send your name, email, contacts, location, advertising ID or any other identifiers. These services process data according to their own policies: <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">Wikimedia Foundation Privacy Policy</a> and <a href="https://mymemory.translated.net/terms-and-conditions" rel="noopener">MyMemory Terms and Conditions</a>.</p>
+    <p>We do not operate any servers and do not receive any of this data.</p>
+
+    <h2>Permissions</h2>
+    <p>On Android the app requests only the Internet permission. The clipboard is used only when you tap “Copy” or long-press a word, to place that word in the clipboard.</p>
+
+    <h2>Children</h2>
+    <p>The app does not collect personal information from anyone, including children under 13.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be published on this page with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:yktdeveloper@gmail.com">yktdeveloper@gmail.com</a>.</p>
+  </article>
+
+  <!-- ===================== РУССКИЙ ===================== -->
+  <article lang="ru" data-lang="ru" hidden>
+    <p class="meta">Noun Generator (<code>com.yktkononov.generatorofnoun</code>) · Дата вступления в силу: 28 ноября 2026 г.</p>
+
+    <div class="summary">
+      <ul>
+        <li>Без аккаунта и регистрации.</li>
+        <li>Без рекламы, аналитики и отслеживания.</li>
+        <li>Разработчик не собирает, не хранит и не продаёт персональные данные.</li>
+        <li>Избранное и настройки хранятся только на вашем устройстве.</li>
+      </ul>
+    </div>
+
+    <h2>Кто мы</h2>
+    <p>Noun Generator — приложение для Android и iOS, которое показывает случайные существительные вместе с переводом и описанием. Его разрабатывает независимый разработчик («мы»). Связаться с нами можно по адресу <a href="mailto:yktdeveloper@gmail.com">yktdeveloper@gmail.com</a>.</p>
+
+    <h2>Данные на вашем устройстве</h2>
+    <p>Для работы приложение хранит только в локальном хранилище на устройстве:</p>
+    <ul>
+      <li>слова, добавленные в избранное;</li>
+      <li>настройки: язык слов, язык приложения и тему;</li>
+      <li>последнее сгенерированное слово;</li>
+      <li>обновлённую копию списков слов, загруженную из Викиданных.</li>
+    </ul>
+    <p>Эти данные никогда не передаются нам. Они удаляются при очистке данных приложения или его удалении. Если на устройстве включено системное резервное копирование (например, резервная копия Android в аккаунте Google), операционная система может включить эти данные в резервную копию устройства; ею управляют ваше устройство и поставщик аккаунта, а не мы.</p>
+
+    <h2>Интернет-сервисы, которые использует приложение</h2>
+    <p>Генерация слов работает без интернета. Чтобы показать описание, картинку и перевод, а также обновить списки слов, приложение напрямую обращается к сторонним сервисам:</p>
+    <ul>
+      <li><strong>Викиданные и Википедия</strong> (Фонд Викимедиа) — <code>wikidata.org</code>, <code>wikipedia.org</code>, <code>wikimedia.org</code>. Приложение запрашивает слово, которое вы смотрите, его значения и связанную статью.</li>
+      <li><strong>MyMemory</strong> (Translated) — <code>api.mymemory.translated.net</code>. Используется, только если статьи на языке приложения нет: слово или текст описания отправляется на машинный перевод.</li>
+    </ul>
+    <p>Как и при любом запросе в интернет, эти сервисы получают технические данные, например IP-адрес и идентификатор приложения в заголовке запроса (<code>NounGeneratorApp/4.0</code>). Приложение не передаёт ваше имя, email, контакты, местоположение, рекламный идентификатор или другие идентификаторы. Сервисы обрабатывают данные по своим правилам: <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">политика конфиденциальности Фонда Викимедиа</a> и <a href="https://mymemory.translated.net/terms-and-conditions" rel="noopener">условия использования MyMemory</a>.</p>
+    <p>У нас нет собственных серверов, и мы не получаем эти данные.</p>
+
+    <h2>Разрешения</h2>
+    <p>На Android приложение запрашивает только доступ к интернету. Буфер обмена используется, только когда вы нажимаете «Копировать» или долго нажимаете на слово, — чтобы поместить это слово в буфер.</p>
+
+    <h2>Дети</h2>
+    <p>Приложение не собирает персональные данные ни у кого, в том числе у детей младше 13 лет.</p>
+
+    <h2>Изменения политики</h2>
+    <p>Если политика изменится, новая версия будет опубликована на этой странице с новой датой вступления в силу.</p>
+
+    <h2>Контакты</h2>
+    <p>Вопросы о политике конфиденциальности: <a href="mailto:yktdeveloper@gmail.com">yktdeveloper@gmail.com</a>.</p>
+  </article>
+
+  <footer>© 2026 Noun Generator</footer>
+</main>
+
+<script>
+  (function () {
+    var titles = { en: 'Privacy Policy', ru: 'Политика конфиденциальности' };
+    function show(lang) {
+      if (!titles[lang]) lang = 'en';
+      document.documentElement.lang = lang;
+      document.getElementById('title').textContent = titles[lang];
+      document.title = 'Noun Generator — ' + titles[lang];
+      document.querySelectorAll('article[data-lang]').forEach(function (a) { a.hidden = a.dataset.lang !== lang; });
+      document.querySelectorAll('.switch button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+    }
+    document.querySelectorAll('.switch button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.dataset.lang);
+        try { history.replaceState(null, '', '?lang=' + b.dataset.lang); } catch (e) {}
+      });
+    });
+    var param = new URLSearchParams(location.search).get('lang');
+    var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    show(param || (nav === 'ru' ? 'ru' : 'en'));
+  })();
+</script>
+</body>
+</html>
